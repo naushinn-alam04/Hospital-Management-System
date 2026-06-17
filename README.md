@@ -39,12 +39,12 @@ Persistent record management using .dat / text files.
 Programming Language: C
 
 Concepts Used:
-Structures (struct)
-File Handling (fopen, fread, fwrite)
-Functions
-Arrays
-Pointers
-Menu-driven programming
+Structures (struct),
+File Handling (fopen, fread, fwrite),
+Functions,
+Arrays,
+Pointers,
+Menu-driven programming.
 
 ▶️ How to Run
 1. Compile the Program
