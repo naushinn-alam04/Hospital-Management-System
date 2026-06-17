@@ -11,31 +11,33 @@ This system helps in organizing hospital data efficiently and performing operati
 
 🧑‍⚕️ Patient Management
 
-Add new patient records
-View all patient details
-Search patient by ID (MRN)
-Update patient information
-Delete patient records
+Add new patient records,
+View all patient details,
+Search patient by ID (MRN),
+Update patient information,
+Delete patient records.
 
 📅 Appointment Management
 
-Schedule new appointments
-View all scheduled appointments
-Store doctor and timing details
+Schedule new appointments,
+View all scheduled appointments,
+Store doctor and timing details.
 
 💰 Billing System
 
-Generate patient bills
-Include consultation/service charges
-Display final payable amount
+Generate patient bills,
+Include consultation/service charges,
+Display final payable amount.
 
 📁 Data Handling
 
-File-based storage system
-Persistent record management using .dat / text files
+File-based storage system,
+Persistent record management using .dat / text files.
 
 🛠️ Technologies Used
+
 Programming Language: C
+
 Concepts Used:
 Structures (struct)
 File Handling (fopen, fread, fwrite)
@@ -61,8 +63,11 @@ Beginner-friendly C project structure
 Real-world application of C programming concepts
 
 👨‍💻 Author
+
 Name: Naushin Alam
+
 Project Type: Academic Mini Project
+
 Language: C Programming
 
 📌 Note
