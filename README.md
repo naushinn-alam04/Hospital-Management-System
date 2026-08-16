@@ -1,4 +1,4 @@
-🏥 HOSPITAL MANAGEMENT SYSTEM (C Programming)
+## 🏥 HOSPITAL MANAGEMENT SYSTEM (C Programming)
 
 ## 📌 Project Description
 
