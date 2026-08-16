@@ -1,13 +1,13 @@
 🏥 HOSPITAL MANAGEMENT SYSTEM (C Programming)
 
-📌 Project Description
+## 📌 Project Description
 
 The Hospital Management System is a console-based application developed using the C programming language.
 It is designed to manage basic hospital operations such as patient records, appointment scheduling, and billing using a file-handling based approach for data storage.
 
 This system helps in organizing hospital data efficiently and performing operations like add, view, search, update, and delete records.
 
-🚀 Features
+## 🚀 Features
 
 🧑‍⚕️ Patient Management
 
@@ -34,7 +34,7 @@ Display final payable amount.
 File-based storage system,
 Persistent record management using .dat / text files.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 Programming Language: C
 
@@ -46,15 +46,15 @@ Arrays,
 Pointers,
 Menu-driven programming.
 
-▶️ How to Run
+## ▶️ How to Run
 1. Compile the Program
 2. Run the program
 
-🎯 Objective
+## 🎯 Objective
 
 The main objective of this project is to digitize basic hospital operations and demonstrate practical implementation of file handling and structured programming in C.
 
-📌 Key Highlights
+## 📌 Key Highlights
 
 Simple and user-friendly menu-driven interface
 Efficient file-based data storage
@@ -62,7 +62,7 @@ Modular design using functions
 Beginner-friendly C project structure
 Real-world application of C programming concepts
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Name: Naushin Alam
 
